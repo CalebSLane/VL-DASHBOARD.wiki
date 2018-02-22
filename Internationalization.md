@@ -5,7 +5,7 @@ Currently supported languages are:
 * French
 
 ## Add Custom Messages
-for each custom_VL_lang.php file that exists, add the message as:
+For each custom_VL_lang.php file that exists, add the message as:
 
 `$lang['context_module_element']              ="message"`
 
