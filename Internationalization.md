@@ -6,7 +6,9 @@ Currently supported languages are:
 
 ## Add Custom Messages
 for each custom_VL_lang.php file that exists, add the message as:
-$lang['context_module_element']              ="message"
+
+`$lang['context_module_element']              ="message"`
+
 context, module, element are lossely defined as of now, but will hopefully be ailed down more as this proceeds. What can you do?
 
 ## Add Non-Supported Language
